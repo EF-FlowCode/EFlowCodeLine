@@ -1,6 +1,6 @@
 {
   "name": "@zuolan/eflowcodeline",
-  "version": "1.7.2",
+  "version": "1.7.3",
   "description": "EFlowCodeLine - High-performance Claude Code StatusLine tool",
   "bin": {
     "eflowcodeline": "bin/eflowcodeline.js"
@@ -9,14 +9,14 @@
     "postinstall": "node scripts/postinstall.js"
   },
   "optionalDependencies": {
-    "@zuolan/eflowcodeline-darwin-x64": "1.7.2",
-    "@zuolan/eflowcodeline-darwin-arm64": "1.7.2",
-    "@zuolan/eflowcodeline-linux-x64": "1.7.2",
-    "@zuolan/eflowcodeline-linux-x64-musl": "1.7.2",
-    "@zuolan/eflowcodeline-linux-arm64": "1.7.2",
-    "@zuolan/eflowcodeline-linux-arm64-musl": "1.7.2",
-    "@zuolan/eflowcodeline-linux-armv7": "1.7.2",
-    "@zuolan/eflowcodeline-win32-x64": "1.7.2"
+    "@zuolan/eflowcodeline-darwin-x64": "1.7.3",
+    "@zuolan/eflowcodeline-darwin-arm64": "1.7.3",
+    "@zuolan/eflowcodeline-linux-x64": "1.7.3",
+    "@zuolan/eflowcodeline-linux-x64-musl": "1.7.3",
+    "@zuolan/eflowcodeline-linux-arm64": "1.7.3",
+    "@zuolan/eflowcodeline-linux-arm64-musl": "1.7.3",
+    "@zuolan/eflowcodeline-linux-armv7": "1.7.3",
+    "@zuolan/eflowcodeline-win32-x64": "1.7.3"
   },
   "repository": {
     "type": "git",

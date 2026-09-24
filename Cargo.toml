@@ -1,6 +1,6 @@
 [package]
 name = "eflowcodeline"
-version = "1.7.2"
+version = "1.7.3"
 edition = "2021"
 description = "EFlowCodeLine (eflowcodeline) - High-performance Claude Code StatusLine tool written in Rust"
 authors = ["Haleclipse"]

@@ -1,6 +1,6 @@
 {
   "name": "@zuolan/eflowcodeline-darwin-x64",
-  "version": "1.7.2",
+  "version": "1.7.3",
   "description": "macOS x64 binary for EFlowCodeLine",
   "files": ["eflowcodeline"],
   "os": ["darwin"],

@@ -1,6 +1,6 @@
 {
   "name": "@zuolan/eflowcodeline-linux-arm64",
-  "version": "1.7.2",
+  "version": "1.7.3",
   "description": "Linux ARM64 binary for EFlowCodeLine",
   "files": ["eflowcodeline"],
   "os": ["linux"],

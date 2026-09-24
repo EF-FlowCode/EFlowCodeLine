@@ -1,6 +1,6 @@
 {
   "name": "@zuolan/eflowcodeline-linux-x64",
-  "version": "1.7.2",
+  "version": "1.7.3",
   "description": "Linux x64 binary for EFlowCodeLine",
   "files": ["eflowcodeline"],
   "os": ["linux"],

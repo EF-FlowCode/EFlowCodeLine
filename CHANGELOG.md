@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.3] - 2026-09-24
+
+### Added
+
+- **模型段显示思考强度（effort）**：模型名后追加 `· <effort>`（如 `Opus 5.5 · medium`）。优先读取 transcript 中最后一条 assistant 消息记录的 `effort`，可反映 `/effort` 仅对当前会话生效的调整；读不到时回退到 `settings.local.json` / `settings.json` 的 `modelSettings.<模型ID>.effortLevel`（兼容 `[1m]` 等后缀），再回退到顶层 `effortLevel`。都没有时仅显示模型名
+- 模型段 metadata 新增 `effort_level`
+
 ## [1.7.2] - 2026-06-10
 
 ### Fixed

@@ -422,4 +422,8 @@ pub struct TranscriptEntry {
     #[serde(rename = "parentUuid")]
     pub parent_uuid: Option<String>,
     pub summary: Option<String>,
+    /// Thinking effort level recorded on assistant entries (e.g. "medium").
+    /// Reflects session-only `/effort` changes that never reach settings.json.
+    #[serde(default)]
+    pub effort: Option<String>,
 }
