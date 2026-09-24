@@ -6,6 +6,9 @@ Cargo.lock
 CLAUDE.md
 .claude/
 
+# CodeGraph
+.codegraph/
+
 # Spec Workflow
 .spec-workflow/
 
