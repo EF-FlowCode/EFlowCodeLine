@@ -350,7 +350,7 @@ pub mod github {
 
     /// Check for updates from GitHub Releases API
     pub fn check_for_updates() -> Result<Option<GitHubRelease>, Box<dyn std::error::Error>> {
-        let url = "https://api.github.com/repos/zuoliangyu/EFlowCodeLine/releases/latest";
+        let url = "https://api.github.com/repos/EF-FlowCode/EFlowCodeLine/releases/latest";
 
         let response = ureq::get(url)
             .set(

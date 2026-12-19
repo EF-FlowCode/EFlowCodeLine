@@ -10,7 +10,7 @@ EFlowCodeLine 是 **EFlowCode 专用版** Claude Code 状态栏工具，集成�
 
 ## 效果预览
 
-![效果预览](https://github.com/zuoliangyu/EFlowCodeLine/blob/master/assets/image.png)
+![效果预览](https://github.com/EF-FlowCode/EFlowCodeLine/blob/master/assets/image.png)
 
 ## 功能特性
 
@@ -39,7 +39,7 @@ npm install -g @zuolan/eflowcodeline
 
 ### 手动下载（可选）
 
-如不便使用 npm，也可从 [Releases](https://github.com/zuoliangyu/EFlowCodeLine/releases) 页面下载对应平台的二进制文件，解压后放到 `~/.claude/eflowcodeline/` 即可。
+如不便使用 npm，也可从 [Releases](https://github.com/EF-FlowCode/EFlowCodeLine/releases) 页面下载对应平台的二进制文件，解压后放到 `~/.claude/eflowcodeline/` 即可。
 
 | 平台 | 文件名 | 说明 |
 |------|--------|------|

@@ -5,7 +5,7 @@
 
 EFlowCodeLine 是 **EFlowCode 专用版** Claude Code 状态栏工具，Rust 编写，支持余额显示、三行 Powerline 布局以及智能终端宽度换行。
 
-> GitHub: https://github.com/zuoliangyu/EFlowCodeLine
+> GitHub: https://github.com/EF-FlowCode/EFlowCodeLine
 
 ## 安装
 

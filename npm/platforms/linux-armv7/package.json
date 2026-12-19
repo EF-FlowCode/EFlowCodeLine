@@ -7,7 +7,7 @@
   "cpu": ["arm"],
   "repository": {
     "type": "git",
-    "url": "https://github.com/zuoliangyu/EFlowCodeLine"
+    "url": "https://github.com/EF-FlowCode/EFlowCodeLine"
   },
   "author": "zuolan",
   "license": "MIT"

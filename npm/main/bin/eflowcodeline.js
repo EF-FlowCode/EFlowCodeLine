@@ -81,7 +81,7 @@ const packageName = packageMap[platformKey];
 if (!packageName) {
   console.error(`Error: Unsupported platform ${platformKey}`);
   console.error('Supported platforms: darwin (x64/arm64), linux (x64/arm64/armv7), win32 (x64)');
-  console.error('Please visit https://github.com/zuoliangyu/EFlowCodeLine for manual installation');
+  console.error('Please visit https://github.com/EF-FlowCode/EFlowCodeLine for manual installation');
   process.exit(1);
 }
 
