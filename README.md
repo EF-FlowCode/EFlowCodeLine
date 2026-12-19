@@ -79,19 +79,19 @@ Windows 示例：
 
 ## 余额显示说明
 
-**无需任何额外配置。**
-
-EFlowCodeLine 自动读取 Claude Code 的 `~/.claude/settings.json` 中已有的环境变量：
+EFlowCodeLine 自动读取 Claude Code 的 `~/.claude/settings.json` 中已有的环境变量，不用另外填 Key：
 
 | 变量 | 说明 |
 |------|------|
 | `ANTHROPIC_AUTH_TOKEN` 或 `ANTHROPIC_API_KEY` | 你的 API Key（EFlowCode 控制台获取） |
 | `ANTHROPIC_BASE_URL` | 中转站地址，如 `https://e-flowcode.cc` |
 
-只要这两个变量已配置（Claude Code 正常工作的前提），余额就会自动显示，无需再做任何设置。
+余额通过 `/v1/dashboard/billing/subscription` 和 `/v1/dashboard/billing/usage` 查询。要显示**账户余额**，需要给这个 Key 打开授权：
 
-> **注意**：余额显示依赖 new-api 后台的「额度查询接口返回令牌额度而非用户额度」开关处于**关闭**状态（即返回用户账户余额而非 API Key 额度）。
-> 管理员可在 `新API后台 → 设置 → 运营设置` 中找到该开关。
+1. 控制台 →「API 密钥」→ 编辑 Claude Code 用的那个 Key
+2. 打开「允许查询账户余额」并保存
+
+没打开时，接口返回的是这个 Key 自己的额度；Key 是无限额度时余额显示为 `∞`。授权按 Key 单独设置，打开后任何拿到这个 Key 的人都能看到账户余额。详见 [查询余额](https://e-flowcode.cc/docs/guides/balance)。
 
 ## 首次使用
 
